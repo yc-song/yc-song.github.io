@@ -88,6 +88,8 @@
 
     p { margin: 0; font-size: 13px; line-height: 1.5; }
     strong { color: #253b35; }
+    .publication-entry__references { margin-top: .5rem; overflow-wrap: anywhere; }
+    a { color: #24584c; text-underline-offset: 2px; }
     .publication-entry__note { margin-top: 5px; font-style: italic; }
   }
 }

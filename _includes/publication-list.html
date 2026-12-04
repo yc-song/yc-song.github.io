@@ -11,7 +11,13 @@
       <p class="publication-entry__summary">{{ paper.excerpt_text | escape }}</p>
       <div class="publication-entry__credits">
         <p class="publication-entry__authors">{{ paper.authors | escape | replace: 'Jonghyun Song', '<strong>Jonghyun Song</strong>' }}</p>
-        {% if paper.note %}<p class="publication-entry__note">{{ paper.note | escape }}</p>{% endif %}
+        {% if paper.equal_contribution %}<p class="publication-entry__note">* Equal contribution</p>{% endif %}
+        {% if paper.proceedings %}<p class="publication-entry__note">{{ paper.proceedings | escape }}, pp. {{ paper.pages }}.</p>{% endif %}
+        {% if paper.note %}<p class="publication-entry__note">{{ paper.note | escape }}{% if paper.earlier_url %} as <a href="{{ paper.earlier_url }}">{{ paper.earlier_title | escape }}</a>{% endif %}.</p>{% endif %}
+        <p class="publication-entry__references">
+          {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">DOI {{ paper.doi }}</a><br>{% endif %}
+          <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv:{{ paper.arxiv }}</a>
+        </p>
       </div>
     </div>
   </article>
