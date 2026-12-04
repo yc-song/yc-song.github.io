@@ -11,27 +11,27 @@ locale                   : "en-US"
 title                    : "Jonghyun (Jong) Song"
 title_separator          : "-"
 name                     : &name "Jonghyun (Jong) Song"
-description              : &description "personal Research Interests: Information Retrieval and Multi-modal Lanugage Models"
+description              : &description "Jonghyun Song studies multimodal retrieval, mathematical reasoning in language models, and the behavior of LLM agents."
 url                      : https://yc-song.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "yc-song/yc-song.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "ps.png"
+  avatar           : "jonghyun-song.png"
   name             : "Jonghyun (Jong) Song"
   pronouns         : "he/him"  
-  bio              : "Research Interests: Information Retrieval and Multi-modal Lanugage Models"
+  bio              : "Ph.D. student in Data Science"
   location         : "Seoul, Korea"
   employer         : "Seoul National University"
   uri              : # URL
   email            : "hyeongoon11@snu.ac.kr" 
 
   # Academic websites
-  arxiv            : https://scholar.google.com/citations?user=FcP_zRYAAAAJ&hl=ko
+  googlescholar    : https://scholar.google.com/citations?user=FcP_zRYAAAAJ&hl=ko
   impactstory      : # URL
   semantic         : # URL
   researchgate     : # URL

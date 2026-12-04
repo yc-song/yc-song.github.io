@@ -1,0 +1,14 @@
+{% assign papers = site.publications | sort: 'position' %}
+<div class="publication-list">
+{% for paper in papers %}
+  <article class="publication-entry">
+    <div class="publication-entry__figure"><img src="{{ paper.thumbnail | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy"></div>
+    <div class="publication-entry__details">
+      <p class="publication-entry__venue">{{ paper.venue | escape }}</p>
+      <{{ include.heading }} class="publication-entry__title"><a href="{{ paper.paperurl }}">{{ paper.title | escape }}</a></{{ include.heading }}>
+      <p class="publication-entry__authors">{{ paper.authors | escape | replace: 'Jonghyun Song', '<strong>Jonghyun Song</strong>' }}</p>
+      <p class="publication-entry__summary">{{ paper.excerpt_text | escape }}</p>
+    </div>
+  </article>
+{% endfor %}
+</div>

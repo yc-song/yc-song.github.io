@@ -1,64 +1,26 @@
 ---
-layout: archive
-title: "CV"
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+[Download my full CV (PDF)]({{ '/files/Jong_CV.pdf' | relative_url }}) · Updated December 4, 2026
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * Github University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**Seoul National University** · Ph.D. in Data Science, March 2022–present<br>
+Advisor: Yohan Jo
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+**Seoul National University** · B.S. in Mechanical Engineering, cum laude, March 2017–February 2022<br>
+Advisor: Kyu-Jin Cho<br>
+Thesis: *Wrist Wearable Robot for Work-Related Musculoskeletal Disorders Prevention*
 
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Research experience
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+- **Seoul National University** · Research Assistant, July 2022–present
+- **NAVER Corporation** · Research Intern, January–March 2025
+- **Seoul National University** · Research Intern with Kyu-Jin Cho, July 2020–December 2021
+
+[Publications]({{ '/publications/' | relative_url }}) · [Honors and awards]({{ '/' | relative_url }}#honors-and-awards) · [Teaching]({{ '/' | relative_url }}#teaching)

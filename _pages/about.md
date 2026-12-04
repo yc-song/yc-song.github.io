@@ -2,46 +2,51 @@
 permalink: /
 title: "Jonghyun (Jong) Song"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
-Hello! I’m Jonghyun (Jong) Song, a Ph.D. student at Seoul National University under the supervision of Dr. Yohan Jo. 
 
-My primary research interests include 
-- Language representations for information retrieval (dense and sparse)
-- The inner workings of language models
-- Other applications of information retrieval (RAG, TALM)
-- Personalized language models
+I’m a Ph.D. student in Data Science at Seoul National University, advised by Yohan Jo. My research brings together information retrieval and natural language processing.
 
-For more details, please refer to my [CV](https://yc-song.github.io/files/Jong_CV.pdf).
+**How can we represent and compare information without losing what matters?** I study dense, sparse, and generative retrieval across text, images, and video, with a focus on the trade-off between retrieval quality and speed.
 
-:newspaper: News
------
-- **Aug. '25** Our paper *Sparse and Dense Retrievers Learn Better Together: Joint Sparse-Dense Optimization for Text-Image Retrieval* is accpeted to [CIKM 2025 Short Research Paper Track](https://cikm2025.org/)
-- **Jan. '25** I have started my internship with the Hyper-Personalized Search Team at NAVER, the leading search engine in Korea!
-- **Nov. '24** Our paper *Comparing Neighbors Together Makes it Easy: Jointly Comparing Multiple Candidates for Efficient and Effective Retrieval* is accepted to [EMNLP 2024 Main](https://openreview.net/forum?id=on35SfGw1H&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DEMNLP%2F2024%2FConference%2FAuthors%23your-submissions))!
+**How do language models reason and make decisions?** I study the strategies models use to solve math problems and how LLM agents choose among search results or decide whether to trust a tool.
 
-:bookmark_tabs: Papers and Presentations
------
-- **Jonghyun Song**, YoungJune Lee, Gyu-hwung Cho, Ilhyeon Song, Saehun Kim, Yohan Jo *Joint Sparse-Dense Optimization for Learned Sparse Text-Image Retrieval*, In CIKM 2025 (Short)
-- **Jonghyun Song**, Cheyon Jin, Wenlong Zhao, Andrew McCallum, Jay-Yoon Lee, *Comparing Neighbors Together Makes it Easy: Jointly Comparing Multiple Candidates for Efficient and Effective Retrieval*, In EMNLP 2024 (Main)/Spotlight Talk at Repl4NLP workshop in ACL 2024
+[Download my CV (PDF)]({{ '/files/Jong_CV.pdf' | relative_url }})
 
+## Publications
 
-🏆Honors and Awards 
-------
-- **Jul. '24** *2nd Place*, VRDIU Competition (Track A) on IJCAI 2024 sponsored by Google Research
-- **Nov. '23** *1st Place (Minister’s Award)* on K-Datascience Hackathon by Ministry of Science and ICT, Korea
-- **Mar. '22** Park Min-Chul Data Science Challenge Scholarship
-- **Mar. '21** Sanhak (Industrial-Educational Cooperation) Foundation Scholarship
+{% include publication-list.html heading="h3" %}
 
-:pencil2: Teaching
-------
-- **Fall '23** Head TA, *Natural Language Processing with Neural Networks*, Seoul National University
-- **Fall '23** Instructor, *Big Data Fintech Specialist Training Course*, Ministry of Employment and Labor
-- **Spring '23** Head TA, *Math and Statistics Foundations for Data Science*, Seoul National University
-- **Fall '22** Head TA, *Applications of Natural Language Processing*, Seoul National University
-- **Fall '22** TA, *Data Science Boot Camp*, Seoul National University
-- **Winter '20** Math Tutor, *Self-Paced Learning & Tutoring Program*, Seoul National University
-- **Fall '19** Undergraduate TA, *Creative Engineering Design*, Seoul National University
+## News
 
+- **2026** · Our work on unreliable tools is part of the Interpreting Agent Behavior workshop at NeurIPS, and SHAPE is part of the AI for Math workshop at ICML.
+- **August 2025** · Our paper on sparse and dense text-image retrieval was accepted to the CIKM short research paper track.
+- **January 2025** · I joined NAVER’s Hyper-Personalized Search Team for a research internship.
+- **November 2024** · Our paper on comparing multiple retrieval candidates appeared in the EMNLP main track.
+
+## Experience
+
+- **Seoul National University** · Research Assistant, July 2022–present. Developed methods for jointly comparing retrieval candidates.
+- **NAVER** · Research Intern, January–March 2025. Built a multimodal item-to-item recommender with dense and sparse representations of text and images.
+- **Seoul National University** · Research Intern with Kyu-Jin Cho, July 2020–December 2021. Developed a soft wearable robot to prevent work-related wrist injuries.
+
+## Honors and awards
+
+- **2024** · Second place, VRDIU Competition (Track A), IJCAI. Led the team on document visual question answering.
+- **2023** · First place (Minister’s Award), K-Datascience Hackathon, Ministry of Science and ICT. Led the team that built a multimodal patent search system.
+- **2022** · Park Min-Chul Data Science Challenge Scholarship, Seoul National University.
+- **2021** · Sanhak Foundation Scholarship, Korea Sanhak Foundation.
+- **2018–2019** · Merit-Based Scholarship, Seoul National University.
+
+## Teaching
+
+- **July 2024** · TA, AI Expert Training Project, Samsung Electronics
+- **Fall 2023** · Head TA, Natural Language Processing with Neural Networks, Seoul National University
+- **Fall 2023** · Instructor, Big Data Fintech Specialist Training Course, Ministry of Employment and Labor
+- **Spring 2023** · Head TA, Math and Statistics Foundations for Data Science, Seoul National University
+- **Fall 2022** · Head TA, Applications of Natural Language Processing, Seoul National University
+- **Fall 2022** · TA, Data Science Boot Camp, Seoul National University
+- **Winter 2020** · Math Tutor, Self-Paced Learning & Tutoring Program, Seoul National University
+- **Fall 2019** · Undergraduate TA, Creative Engineering Design, Seoul National University
