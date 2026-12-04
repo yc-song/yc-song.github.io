@@ -13,7 +13,7 @@ I’m a Ph.D. student in Data Science at Seoul National University, advised by Y
 
 **How do language models reason and make decisions?** I study the strategies models use to solve math problems and how LLM agents choose among search results or decide whether to trust a tool.
 
-[Download my CV (PDF)]({{ '/files/Jong_CV.pdf' | relative_url }})
+[CV]({{ '/files/Jong_CV.pdf' | relative_url }})
 
 ## Publications
 
