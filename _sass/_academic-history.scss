@@ -1,0 +1,51 @@
+.academic-history {
+  max-width: 48rem;
+
+  &__school {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    margin: 1rem 0;
+
+    img { display: block; width: 52px; height: auto; }
+    h3 { margin: 0; color: #243a35; }
+  }
+
+  dl { margin: 0; }
+
+  dt {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .2rem 1rem;
+    margin: 0;
+    font-size: .97rem;
+    line-height: 1.45;
+
+    span {
+      color: #59635f;
+      font-size: .82rem;
+      font-weight: normal;
+      white-space: nowrap;
+    }
+  }
+
+  dd {
+    margin: .2rem 0 0;
+    color: #45504c;
+    font-size: .86rem;
+    line-height: 1.5;
+  }
+
+  dd + dt {
+    margin-top: .7rem;
+    padding-top: .7rem;
+    border-top: 1px solid #e1e5de;
+  }
+
+  @media (max-width: 600px) {
+    dt { display: block; }
+    dt span { display: block; }
+  }
+}

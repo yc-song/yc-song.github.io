@@ -19,18 +19,7 @@ I’m a Ph.D. student in Data Science at Seoul National University, advised by Y
 
 {% include publication-list.html heading="h3" %}
 
-## News
-
-- **2026** · Our work on unreliable tools is part of the Interpreting Agent Behavior workshop at NeurIPS, and SHAPE is part of the AI for Math workshop at ICML.
-- **August 2025** · Our paper on sparse and dense text-image retrieval was accepted to the CIKM short research paper track.
-- **January 2025** · I joined NAVER’s Hyper-Personalized Search Team for a research internship.
-- **November 2024** · Our paper on comparing multiple retrieval candidates appeared in the EMNLP main track.
-
-## Experience
-
-- **Seoul National University** · Research Assistant, July 2022–present. Developed methods for jointly comparing retrieval candidates.
-- **NAVER** · Research Intern, January–March 2025. Built a multimodal item-to-item recommender with dense and sparse representations of text and images.
-- **Seoul National University** · Research Intern with Kyu-Jin Cho, July 2020–December 2021. Developed a soft wearable robot to prevent work-related wrist injuries.
+{% include education-experience.html %}
 
 ## Honors and awards
 
