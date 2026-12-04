@@ -6,7 +6,6 @@
       <img src="{{ paper.thumbnail | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy">
     </a>
     <div class="publication-entry__details">
-      <p class="publication-entry__venue">{{ paper.venue | escape }}</p>
       <{{ include.heading }} class="publication-entry__title"><a href="{{ paper.paperurl }}">{{ paper.title | escape }}</a></{{ include.heading }}>
       <p class="publication-entry__summary">{{ paper.excerpt_text | escape }}</p>
       <div class="publication-entry__credits">
